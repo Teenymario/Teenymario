@@ -1,13 +1,14 @@
-Hello, hi how are you  
-How come you are here busy reading my bio?  
-Spend your time making something cool, something big, something amazing.  
+YHWH is everything
 
-I like the following:  
-Java  
-Javascript  
-PHP  
-Logic (like in circuits in real life)  
-Math  
-Calculus  
-Science  
-And nature  
+Dedicated nerd with a large amount of nerdery and tomfoolery
+
+Interests:
+Game development
+Mathematics (Calculus, Algebra, Tensors, Proofs)
+Physics
+Programming (Java, Rust, Javascript/Typescript, HTML, CSS, PHP)
+Languages/Conlanging
+
+Notable projects:
+Java game engine - Teenymario/Dev_Engine
+In progress complete game written in Rust
